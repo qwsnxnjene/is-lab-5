@@ -1,0 +1,2 @@
+temperature 10 low 0 0 15 medium 10 25 40 high 35 50 50
+speed 0 slow 0 0 30 medium 20 50 80 fast 70 100 100

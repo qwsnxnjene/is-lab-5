@@ -1,0 +1,3 @@
+temperature low => speed slow
+temperature medium => speed medium
+temperature high => speed fast
